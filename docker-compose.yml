@@ -1,0 +1,7 @@
+
+services:
+  web:
+    build: .
+    container_name: my-api-compose
+    ports:
+      - "8000:8000"
