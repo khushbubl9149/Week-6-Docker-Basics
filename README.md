@@ -20,6 +20,9 @@ This project demonstrates how to containerize a simple Python FastAPI applicatio
 - Used Docker Compose to manage the application.
 - Created a .dockerignore file.
 - ## Deployment
+- Open these two addresses using your actual Render URL:
+- https://fastapi-week7-deployment.onrender.com/
+- https://fastapi-week7-deployment.onrender.com/docs
 
 **Platform:** Render
 
